@@ -1,0 +1,16 @@
+US- the start
+* Start building the app to handle it
+* Start working with a big city transport system to integrate it in
+* Try to get three new transport systems each month so we have 36 stations in a year. 
+Foreign English countries
+* Start making foreign banks and headquarters in Ireland and Australia 
+* Make or find a foreign currency exchange method
+* In half a year get stations from Canada, UK, Ireland, Australia, and new Zealand 
+Foreign non-English countries
+* In a year get most major European system in the app
+* Establish headquarters in South America and Asia 
+* In another year get all Asia and the rest of the world
+Non English mode
+* In a year get the translate mode for French, German, and Spanish
+* In half a year get Chinese,
+* Finish the rest of the languages
