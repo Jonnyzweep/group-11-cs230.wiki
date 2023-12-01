@@ -1,0 +1,3 @@
+## **Item 4.B Priorities**
+
+Our highest OKR priority would be the market expansion. Our main goal is to develop the app and expand its presence in the United States first then expand into newer markets like other countries with different languages. Once the app is published and running, we will measure the use of the app by our users. Then, we will start getting feedbacks from our users and keep improving the app to match users satisfaction and expectations.
