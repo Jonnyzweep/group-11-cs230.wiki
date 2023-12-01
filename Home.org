@@ -1,4 +1,5 @@
 Welcome to the group-11-cs230 wiki!
 
 This is a mock up company we made for our class.
-https://youtu.be/Y5XFiMARPlk
+Here is the Youtube Video
+[[https://youtu.be/Y5XFiMARPlk][https://youtu.be/Y5XFiMARPlk]]
