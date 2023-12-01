@@ -1,16 +1,14 @@
-US- the start
-* Start building the app to handle it
+User Engagement Metrics:
+* Increase user engagement on “Always Moving” within the United States for a start.
 * Start working with a big city transport system to integrate it in
 * Try to get three new transport systems each month so we have 36 stations in a year. 
-Foreign English countries
-* Start making foreign banks and headquarters in Ireland and Australia 
-* Make or find a foreign currency exchange method
-* In half a year get stations from Canada, UK, Ireland, Australia, and new Zealand 
-Foreign non-English countries
-* In a year get most major European system in the app
-* Establish headquarters in South America and Asia 
-* In another year get all Asia and the rest of the world
-Non English mode
-* In a year get the translate mode for French, German, and Spanish
-* In half a year get Chinese,
-* Finish the rest of the languages
+Customer Satisfaction
+* Improve overall customer satisfaction and get three new transport systems each month so we have 36 stations in a year.
+* Set up a customer support system within a year to help with our satisfaction.  
+Market Expansion
+* Expand the app's presence in other Countries with Native language other than English. Within the first year, get the translate mode for French, German, and Spanish languages to be able to successfully get foreign users.
+Exchange Rates
+* Improve foreign currency exchange rate.
+* Find a service that best suit our needs while starting our Market Expansion.
+Technology and Performance
+* Enhance the app's technological performance.
