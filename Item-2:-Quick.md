@@ -1,1 +1,1 @@
-aaa
+Here at “Always Moving”, Our goal is to create a world where transportation is universally accessible and as efficient as possible. We are dedicated to providing clear and honest information about ticketing, fares, and transportation options so that our users can make informed choices. One of our biggest fears is transportation being frustrating or an inconvenience to anyone,  which is what drives us to constantly seek new and improved ways of making the world of transportation as simple as possible.
