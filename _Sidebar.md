@@ -21,11 +21,3 @@
 **Item 4 : Experimentation & Priorities**
 * [A. Experimentation](https://github.com/Jonnyzweep/group-11-cs230/wiki/A.-Experimentation)
 * [B. Priorities](https://github.com/Jonnyzweep/group-11-cs230/wiki/B.-Priorities)
-
-**Quick Run Down**
-* [Item 1: Fast](https://github.com/Jonnyzweep/group-11-cs230/wiki/Item-1:-Quick)
-* [Teams: Fast](https://github.com/Jonnyzweep/group-11-cs230/wiki/Teams:-Quick)
-* [Item 2: Fast](https://github.com/Jonnyzweep/group-11-cs230/wiki/Item-2:-Quick)
-* [Item 3: Fast](https://github.com/Jonnyzweep/group-11-cs230/wiki/Item-3:-Quick)
-* [Item 4: Fast](https://github.com/Jonnyzweep/group-11-cs230/wiki/Item-4:-Quick)
-
