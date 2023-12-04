@@ -1,1 +1,1 @@
-aaa
+We have three board members we believe are a great a fit to our AI startup company which are Elon Musk, Steve Jobs, Jeff Bezos. The one member that stood out the most was Elon Musk because his vision and drive to always push the boundaries corresponded to what we are as a AI startup company, as we want to push through the impossible of AI technology.
