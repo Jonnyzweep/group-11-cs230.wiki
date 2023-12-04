@@ -3,3 +3,5 @@ Welcome to the group-11-cs230 wiki!
 This is a mock up company we made for our class.
 Here is the Youtube Video
 [[https://youtu.be/Y5XFiMARPlk][https://youtu.be/Y5XFiMARPlk]]
+
+Slides: [[https://docs.google.com/presentation/d/1fH8kMWVmyW4EaR57DLrxo4bg6ytpSNNJO6JUC9J8Fm4/edit?usp=sharing][https://docs.google.com/presentation/d/1fH8kMWVmyW4EaR57DLrxo4bg6ytpSNNJO6JUC9J8Fm4/edit?usp=sharing]]
